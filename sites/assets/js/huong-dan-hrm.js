@@ -75,7 +75,7 @@ const LEAVE = [
   { n: "Nghỉ con ốm", c: "Khi con CBNV ốm có giấy xác nhận của cơ sở khám bệnh, chữa bệnh.", t: "Theo thời gian ghi trên giấy xác nhận." },
   { n: "Nghỉ cưới bản thân / con", c: "Khi bản thân/con cưới.", t: "Bản thân kết hôn: nghỉ 03 ngày. Con kết hôn: nghỉ 01 ngày." },
   { n: "Nghỉ đi du lịch (theo chế độ Công ty)", c: "Khi CBNV đi du lịch theo chế độ của Công ty (không tính cho đối tượng mua vé đi tự túc).", t: "Theo thời gian tổ chức tour." },
-  { n: "Phép bù", c: "Khi đăng ký tăng ca trên web, CBNV có hai lựa chọn: thời gian tăng ca được tính thành tiền hoặc chuyển sang phép bù.", t: "Nếu chọn phép bù, phần mềm tự động tính số giờ tăng ca được chuyển thành phép bù, tùy số giờ làm thêm. Ví dụ: 02 giờ làm thêm = 0,25 ngày phép." },
+  { n: "Phép bù", c: "Khi đăng ký tăng ca trên web, CBNV có hai lựa chọn: thời gian tăng ca được tính thành tiền hoặc chuyển sang phép bù.", t: "Nếu chọn phép bù, phần mềm tự động tính số giờ tăng ca được chuyển thành phép bù, tùy số giờ làm thêm." },
   { n: "Phép công tác", c: "Khi đi công tác theo kế hoạch đã được phê duyệt.", t: "Theo số ngày trên tờ trình/kế hoạch công tác đã được phê duyệt." },
   { n: "Phép thâm niên", c: "", t: "Tùy theo số lượng phép được cấp. Cứ 05 năm làm việc, CBNV được hưởng thêm 01 ngày phép." },
   { n: "Tồn phép đầu năm", c: "", t: "Tùy theo số lượng phép được cấp. Lưu ý: phép tồn của năm trước sử dụng cho đến hết Quý I của năm sau." },

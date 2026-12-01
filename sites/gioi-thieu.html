@@ -1,149 +1,396 @@
 <!doctype html>
 <html lang="vi">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-<meta name="robots" content="noindex, nofollow" />
-<meta name="theme-color" content="#1c3167" />
-<title>Chào mừng đến Bepharco</title>
-<link rel="icon" type="image/png" href="data:image/png;base64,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" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover"
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#1c3167" />
+    <title>Chào mừng đến Bepharco</title>
+    <link
+      rel="icon"
+      type="image/png"
+      href="data:image/png;base64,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"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;1,600&family=Oswald:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
-<link rel="stylesheet" href="assets/css/gioi-thieu.css" />
-</head>
-<body class="story-mode">
-<div id="ripples" aria-hidden="true"></div>
-<div id="stage" data-theme="light" data-scene="0" aria-label="Giới thiệu Bepharco">
-  <div class="autobar" id="autobar" aria-hidden="true"></div>
-  <div class="chrome-top">
-    <img class="mini-logo" data-img="logo" alt="Bepharco" />
-    <button class="skip" id="skip" type="button">Bỏ qua giới thiệu</button>
-  </div>
+    <link rel="stylesheet" href="assets/css/gioi-thieu.css" />
+  </head>
+  <body class="story-mode">
+    <div id="ripples" aria-hidden="true"></div>
+    <div
+      id="stage"
+      data-theme="light"
+      data-scene="0"
+      aria-label="Giới thiệu Bepharco"
+    >
+      <div class="autobar" id="autobar" aria-hidden="true"></div>
+      <div class="chrome-top">
+        <img class="mini-logo" data-img="logo" alt="Bepharco" />
+        <button class="skip" id="skip" type="button">Bỏ qua giới thiệu</button>
+      </div>
 
-  <!-- 0: chào mừng -->
-  <section class="scene s-welcome is-active in" data-theme="light" aria-label="Chào mừng">
-    <div class="cupbox" id="cupbox">
-      <img data-img="cup" alt="" />
-      <div class="cup-rings"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i></div>
-    </div>
-    <div class="w-wash"></div>
-    <div class="scroll"><div class="scene-in">
-      <div class="w-copy">
-        <img class="w-logo rv" data-img="logo" alt="Bepharco" style="--d:100" />
-        <p class="w-tag rv" style="--d:250">Thuốc tốt – Sức khỏe tốt</p>
-        <h1 class="w-title"><span class="rv" style="--d:450">Chào mừng bạn</span><span class="rv" style="--d:600">đến với Bepharco</span></h1>
-        <p class="w-sub rv" style="--d:850">Vài phút làm quen với câu chuyện của công ty, rồi chọn hướng dẫn bạn cần: chấm công – nghỉ phép trên phần mềm HRM, hoặc đăng nhập email.</p>
-        <div class="w-cta rv" style="--d:1050">
-          <button class="btn-go" type="button" data-next>Bắt đầu
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-          <button class="link-soft" type="button" data-skip>Bỏ qua, chọn hướng dẫn</button>
+      <!-- 0: chào mừng -->
+      <section
+        class="scene s-welcome is-active in"
+        data-theme="light"
+        aria-label="Chào mừng"
+      >
+        <div class="cupbox" id="cupbox">
+          <img data-img="cup" alt="" />
+          <div class="cup-rings">
+            <i style="--k: 0"></i><i style="--k: 1"></i><i style="--k: 2"></i
+            ><i style="--k: 3"></i>
+          </div>
         </div>
-      </div>
-    </div></div>
-  </section>
-
-  <!-- 1: lịch sử -->
-  <section class="scene s-history" data-theme="dark" aria-label="Lịch sử hình thành">
-    <div class="h-rings" id="hrings"></div>
-    <div class="scroll"><div class="scene-in">
-      <header>
-        <h2 class="h-title rv" style="--d:100">Từ một phòng bào chế thuốc ở Bến Tre đến Bepharco hôm nay</h2>
-        <p class="h-lede rv" style="--d:250">Hơn 60 năm đồng hành cùng sức khỏe cộng đồng, bắt đầu từ năm 1963.</p>
-      </header>
-      <div class="tl" id="tl">
-        <svg class="tl-svg" id="tlsvg" aria-hidden="true"><path class="tl-base" id="tlbase"/><path class="tl-line" id="tlline"/></svg>
-        <ol id="tlist"></ol>
-      </div>
-      <div class="awards rv" style="--d:3400">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>Top 10 các công ty kinh doanh và phân phối dược phẩm tại Việt Nam (Vietnam Top 10 Pharmacy Reputation Award)</span>
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg>Bình chọn Thương hiệu số 1 Việt Nam 2025 (Vietnam No.1 Brand Awards 2025)</span>
-      </div>
-    </div></div>
-  </section>
-
-  <!-- 2: quy mô -->
-  <section class="scene s-scale" data-theme="light" aria-label="Quy mô hiện nay">
-    <div class="scroll"><div class="scene-in">
-      <h2 class="sec-title rv" style="--d:100">Bepharco hôm nay</h2>
-      <p class="sec-lede rv" style="--d:220">Một hệ thống khép kín từ nhập khẩu, nghiên cứu, sản xuất, gia công đến phân phối, phục vụ hơn 35.000 bệnh viện, phòng khám và nhà thuốc.</p>
-      <div class="sc-grid">
-        <div class="rv" style="--d:350">
-          <div class="big-n"><b data-count="614">0</b><span>nhân sự</span></div>
-          <ul class="meter" id="meter"></ul>
-          <p class="meter-note">Số liệu theo hồ sơ năng lực công ty.</p>
+        <div class="w-wash"></div>
+        <div class="scroll">
+          <div class="scene-in">
+            <div class="w-copy">
+              <img
+                class="w-logo rv"
+                data-img="logo"
+                alt="Bepharco"
+                style="--d: 100"
+              />
+              <p class="w-tag rv" style="--d: 250">Thuốc tốt – Sức khỏe tốt</p>
+              <h1 class="w-title">
+                <span class="rv" style="--d: 450">Chào mừng bạn</span
+                ><span class="rv" style="--d: 600">đến với Bepharco</span>
+              </h1>
+              <p class="w-sub rv" style="--d: 850">
+                Vài phút làm quen với câu chuyện của công ty, rồi chọn hướng dẫn
+                bạn cần: cách đăng nhập email, chấm công – nghỉ phép trên phần
+                mềm HRM.
+              </p>
+              <div class="w-cta rv" style="--d: 1050">
+                <button class="btn-go" type="button" data-next>
+                  Bắt đầu
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.4"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path d="M5 12h14M13 6l6 6-6 6" />
+                  </svg>
+                </button>
+                <button class="link-soft" type="button" data-skip>
+                  Bỏ qua, chọn hướng dẫn
+                </button>
+              </div>
+            </div>
+          </div>
         </div>
-        <dl class="facts rv" style="--d:500" id="facts"></dl>
-      </div>
-    </div></div>
-  </section>
+      </section>
 
-  <!-- 3: mạng lưới -->
-  <section class="scene s-net" data-theme="light" aria-label="Công ty con và chi nhánh">
-    <div class="scroll"><div class="scene-in">
-      <h2 class="sec-title rv" style="--d:100">Một hệ thống, nhiều đơn vị</h2>
-      <p class="sec-lede rv" style="--d:220">Bepharco có trụ sở chính tại Vĩnh Long, cùng 3 công ty con và 7 chi nhánh trải dài từ Bắc vào Nam.</p>
-      <div class="net-grid">
-        <div>
-          <h3 class="net-h rv" style="--d:380"><b data-count="3">0</b>công ty con</h3>
-          <ul class="subs" id="subs"></ul>
+      <!-- 1: lịch sử -->
+      <section
+        class="scene s-history"
+        data-theme="dark"
+        aria-label="Lịch sử hình thành"
+      >
+        <div class="h-rings" id="hrings"></div>
+        <div class="scroll">
+          <div class="scene-in">
+            <header>
+              <h2 class="h-title rv" style="--d: 100">
+                Từ một phòng bào chế thuốc ở Bến Tre đến Bepharco hôm nay
+              </h2>
+              <p class="h-lede rv" style="--d: 250">
+                Hơn 60 năm đồng hành cùng sức khỏe cộng đồng, bắt đầu từ năm
+                1963.
+              </p>
+            </header>
+            <div class="tl" id="tl">
+              <svg class="tl-svg" id="tlsvg" aria-hidden="true">
+                <path class="tl-base" id="tlbase" />
+                <path class="tl-line" id="tlline" />
+              </svg>
+              <ol id="tlist"></ol>
+            </div>
+            <div class="awards rv" style="--d: 3400">
+              <span
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"
+                  /></svg
+                >Top 10 các công ty kinh doanh và phân phối dược phẩm tại Việt
+                Nam (Vietnam Top 10 Pharmacy Reputation Award)</span
+              >
+              <span
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"
+                  /></svg
+                >Bình chọn Thương hiệu số 1 Việt Nam 2025 (Vietnam No.1 Brand
+                Awards 2025)</span
+              >
+            </div>
+          </div>
         </div>
-        <div>
-          <h3 class="net-h rv" style="--d:380"><b data-count="7">0</b>chi nhánh</h3>
-          <div class="regions" id="regions"></div>
+      </section>
+
+      <!-- 2: quy mô -->
+      <section
+        class="scene s-scale"
+        data-theme="light"
+        aria-label="Quy mô hiện nay"
+      >
+        <div class="scroll">
+          <div class="scene-in">
+            <h2 class="sec-title rv" style="--d: 100">Bepharco hôm nay</h2>
+            <p class="sec-lede rv" style="--d: 220">
+              Một hệ thống khép kín từ nhập khẩu, nghiên cứu, sản xuất, gia công
+              đến phân phối, phục vụ hơn 35.000 bệnh viện, phòng khám và nhà
+              thuốc.
+            </p>
+            <div class="sc-grid">
+              <div class="rv" style="--d: 350">
+                <div class="big-n">
+                  <b data-count="614">0</b><span>nhân sự</span>
+                </div>
+                <ul class="meter" id="meter"></ul>
+                <p class="meter-note">Số liệu theo hồ sơ năng lực công ty.</p>
+              </div>
+              <dl class="facts rv" style="--d: 500" id="facts"></dl>
+            </div>
+          </div>
         </div>
-      </div>
-    </div></div>
-  </section>
+      </section>
 
-  <!-- 4: triết lý -->
-  <section class="scene s-phil" data-theme="dark" aria-label="Sứ mệnh, tầm nhìn, triết lý">
-    <div class="p-rings" id="prings"></div>
-    <div class="scroll"><div class="scene-in">
-      <h2 class="p-quote" aria-label="Dược tâm – Trà đạo – Sức khỏe dài lâu">
-        <span class="rv" style="--d:200">Dược tâm</span>
-        <span class="rv" style="--d:550">Trà đạo</span>
-        <span class="rv" style="--d:900">Sức khỏe dài lâu</span>
-      </h2>
-      <p class="p-sub rv" style="--d:1250">Mục tiêu Bepharco hướng tới cho cộng đồng và xã hội.</p>
-      <div class="p-cols">
-        <div class="rv" style="--d:1450"><h3>Sứ mệnh</h3><p>Kết nối tri thức dược học (R&amp;D), lâm sàng, sản xuất và phân phối thuốc cho cộng đồng. <b>Phụng sự sức khỏe cộng đồng.</b></p></div>
-        <div class="rv" style="--d:1650"><h3>Tầm nhìn</h3><p>Là tủ thuốc tin cậy của gia đình, là đối tác không thể thiếu của nhà sản xuất, nhà phân phối, bệnh viện… Trở thành <b>Top 5 doanh nghiệp sản xuất và phân phối dược phẩm tại Việt Nam.</b></p></div>
-        <div class="rv" style="--d:1850"><h3>Triết lý kinh doanh</h3><p>Vận dụng triết lý Trà trong kinh doanh Dược, lấy kim chỉ nam <b>“Không thể thiếu nhau”</b> giữa Trà và Dược vì sức khỏe cộng đồng.</p></div>
-      </div>
-    </div></div>
-  </section>
+      <!-- 3: mạng lưới -->
+      <section
+        class="scene s-net"
+        data-theme="light"
+        aria-label="Công ty con và chi nhánh"
+      >
+        <div class="scroll">
+          <div class="scene-in">
+            <h2 class="sec-title rv" style="--d: 100">
+              Một hệ thống, nhiều đơn vị
+            </h2>
+            <p class="sec-lede rv" style="--d: 220">
+              Bepharco có trụ sở chính tại Vĩnh Long, cùng 3 công ty con và 7
+              chi nhánh trải dài từ Bắc vào Nam.
+            </p>
+            <div class="net-grid">
+              <div>
+                <h3 class="net-h rv" style="--d: 380">
+                  <b data-count="3">0</b>công ty con
+                </h3>
+                <ul class="subs" id="subs"></ul>
+              </div>
+              <div>
+                <h3 class="net-h rv" style="--d: 380">
+                  <b data-count="7">0</b>chi nhánh
+                </h3>
+                <div class="regions" id="regions"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
 
-  <!-- 5: chọn hướng dẫn -->
-  <section class="scene s-end" data-theme="dark" aria-label="Chọn hướng dẫn">
-    <div class="photo" id="teamPhoto"></div>
-    <div class="scroll"><div class="scene-in">
-      <h2 class="e-title rv" style="--d:200">Chúc bạn một khởi đầu thuận lợi tại Bepharco</h2>
-      <p class="e-sub rv" style="--d:380">Hãy chọn hướng dẫn bạn cần xem trước. Bạn có thể quay lại xem phần còn lại bất cứ lúc nào.</p>
-      <div class="hub rv" style="--d:560">
-        <a class="hub-card pri" id="hubHrm" data-leave href="huong-dan-hrm.html"><span class="hk">Hướng dẫn 1</span><b>Chấm công – nghỉ phép</b><span class="hd">Giờ làm việc, các loại phép và cách dùng phần mềm HRM</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <a class="hub-card" id="hubMail" data-leave href="huong-dan-mail.html"><span class="hk">Hướng dẫn 2</span><b>Đăng nhập email</b><span class="hd">Microsoft 365 và xác thực bằng điện thoại</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-      <div class="e-links rv" style="--d:760">
-        <a class="link-soft light" id="contactLink" href="it-contact.html">Liên hệ phòng CNTT</a>
-        <button class="link-soft light" id="restart" type="button">Xem lại giới thiệu</button>
+      <!-- 4: triết lý -->
+      <section
+        class="scene s-phil"
+        data-theme="dark"
+        aria-label="Sứ mệnh, tầm nhìn, triết lý"
+      >
+        <div class="p-rings" id="prings"></div>
+        <div class="scroll">
+          <div class="scene-in">
+            <h2
+              class="p-quote"
+              aria-label="Dược tâm – Trà đạo – Sức khỏe dài lâu"
+            >
+              <span class="rv" style="--d: 200">Dược tâm</span>
+              <span class="rv" style="--d: 550">Trà đạo</span>
+              <span class="rv" style="--d: 900">Sức khỏe dài lâu</span>
+            </h2>
+            <p class="p-sub rv" style="--d: 1250">
+              Mục tiêu Bepharco hướng tới cho cộng đồng và xã hội.
+            </p>
+            <div class="p-cols">
+              <div class="rv" style="--d: 1450">
+                <h3>Sứ mệnh</h3>
+                <p>
+                  Kết nối tri thức dược học (R&amp;D), lâm sàng, sản xuất và
+                  phân phối thuốc cho cộng đồng.
+                  <b>Phụng sự sức khỏe cộng đồng.</b>
+                </p>
+              </div>
+              <div class="rv" style="--d: 1650">
+                <h3>Tầm nhìn</h3>
+                <p>
+                  Là tủ thuốc tin cậy của gia đình, là đối tác không thể thiếu
+                  của nhà sản xuất, nhà phân phối, bệnh viện… Trở thành
+                  <b
+                    >Top 5 doanh nghiệp sản xuất và phân phối dược phẩm tại Việt
+                    Nam.</b
+                  >
+                </p>
+              </div>
+              <div class="rv" style="--d: 1850">
+                <h3>Triết lý kinh doanh</h3>
+                <p>
+                  Vận dụng triết lý Trà trong kinh doanh Dược, lấy kim chỉ nam
+                  <b>“Không thể thiếu nhau”</b> giữa Trà và Dược vì sức khỏe
+                  cộng đồng.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5: chọn hướng dẫn -->
+      <section
+        class="scene s-end"
+        data-theme="dark"
+        aria-label="Chọn hướng dẫn"
+      >
+        <div class="photo" id="teamPhoto"></div>
         <span class="e-cap">Ban lãnh đạo Bepharco</span>
+        <div class="scroll">
+          <div class="scene-in">
+            <h2 class="e-title rv" style="--d: 200">
+              Chúc bạn một khởi đầu thuận lợi tại Bepharco
+            </h2>
+            <p class="e-sub rv" style="--d: 380">
+              Hãy chọn hướng dẫn bạn cần xem trước. Bạn có thể quay lại xem phần
+              còn lại bất cứ lúc nào.
+            </p>
+            <div class="hub rv" style="--d: 560">
+              <a
+                class="hub-card pri"
+                id="hubMail"
+                data-leave
+                href="huong-dan-mail.html"
+                ><span class="hk">Hướng dẫn</span><b>Đăng nhập email</b
+                ><span class="hd"
+                  >Microsoft 365 và xác thực bằng điện thoại</span
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14M13 6l6 6-6 6" /></svg
+              ></a>
+              <a
+                class="hub-card"
+                id="hubHrm"
+                data-leave
+                href="huong-dan-hrm.html"
+                ><span class="hk">Hướng dẫn</span><b>Chấm công – nghỉ phép</b
+                ><span class="hd"
+                  >Giờ làm việc, các loại phép và cách dùng phần mềm HRM</span
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.4"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14M13 6l6 6-6 6" /></svg
+              ></a>
+            </div>
+            <div class="e-links rv" style="--d: 760">
+              <a class="link-soft light" id="contactLink" href="it-contact.html"
+                >Liên hệ phòng CNTT</a
+              >
+              <button class="link-soft light" id="restart" type="button">
+                Xem lại giới thiệu
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="chrome-nav" id="cnav">
+        <button class="nav-btn" id="prev" type="button" aria-label="Cảnh trước">
+          <svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M19 12H5M11 6l-6 6 6 6" />
+          </svg>
+        </button>
+        <div
+          class="dots"
+          id="dots"
+          role="tablist"
+          aria-label="Các phần giới thiệu"
+        ></div>
+        <button
+          class="nav-btn"
+          id="next"
+          type="button"
+          aria-label="Cảnh tiếp theo"
+        >
+          <span class="lb">Tiếp tục</span
+          ><svg
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 12h14M13 6l6 6-6 6" />
+          </svg>
+        </button>
+        <button
+          class="nav-btn tog"
+          id="autotog"
+          type="button"
+          aria-pressed="true"
+          aria-label="Tạm dừng tự chuyển cảnh"
+          title="Tạm dừng tự chuyển cảnh"
+        >
+          <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor">
+            <rect x="6" y="5" width="4" height="14" rx="1.2" />
+            <rect x="14" y="5" width="4" height="14" rx="1.2" />
+          </svg>
+          <svg class="i-play" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"
+            />
+          </svg>
+        </button>
       </div>
-    </div></div>
-  </section>
+    </div>
 
-  <div class="chrome-nav" id="cnav">
-    <button class="nav-btn" id="prev" type="button" aria-label="Cảnh trước"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
-    <div class="dots" id="dots" role="tablist" aria-label="Các phần giới thiệu"></div>
-    <button class="nav-btn" id="next" type="button" aria-label="Cảnh tiếp theo"><span class="lb">Tiếp tục</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-    <button class="nav-btn tog" id="autotog" type="button" aria-pressed="true" aria-label="Tạm dừng tự chuyển cảnh" title="Tạm dừng tự chuyển cảnh">
-      <svg class="i-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="5" width="4" height="14" rx="1.2"/><rect x="14" y="5" width="4" height="14" rx="1.2"/></svg>
-      <svg class="i-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13a1 1 0 0 0 1.5.86l10.5-6.5a1 1 0 0 0 0-1.72L9.5 4.64A1 1 0 0 0 8 5.5z"/></svg>
-    </button>
-  </div>
-</div>
-
-<script src="assets/js/gioi-thieu.js"></script>
-</body>
+    <script src="assets/js/gioi-thieu.js"></script>
+  </body>
 </html>
